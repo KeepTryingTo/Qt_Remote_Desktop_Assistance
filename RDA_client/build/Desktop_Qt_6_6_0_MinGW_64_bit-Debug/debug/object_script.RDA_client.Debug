@@ -1,0 +1,10 @@
+debug/ledindicator.o
+debug/main.o
+debug/client.o
+debug/remotescreenwidget.o
+debug/sendfile.o
+debug/qrc_resources.o
+debug/moc_client.o
+debug/moc_ledindicator.o
+debug/moc_remotescreenwidget.o
+debug/moc_sendfile.o

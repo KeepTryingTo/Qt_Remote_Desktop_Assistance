@@ -1,0 +1,14 @@
+debug/ledindicator.o
+debug/main.o
+debug/remotekeyboardcontroller.o
+debug/remotemousecontroller.o
+debug/screencapturer.o
+debug/sendfile.o
+debug/server.o
+debug/qrc_resources.o
+debug/moc_ledindicator.o
+debug/moc_remotekeyboardcontroller.o
+debug/moc_remotemousecontroller.o
+debug/moc_screencapturer.o
+debug/moc_sendfile.o
+debug/moc_server.o

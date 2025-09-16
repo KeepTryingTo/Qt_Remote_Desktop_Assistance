@@ -1,0 +1,10 @@
+release/ledindicator.o
+release/main.o
+release/client.o
+release/remotescreenwidget.o
+release/sendfile.o
+release/qrc_resources.o
+release/moc_client.o
+release/moc_ledindicator.o
+release/moc_remotescreenwidget.o
+release/moc_sendfile.o

@@ -1,0 +1,14 @@
+release/ledindicator.o
+release/main.o
+release/remotekeyboardcontroller.o
+release/remotemousecontroller.o
+release/screencapturer.o
+release/sendfile.o
+release/server.o
+release/qrc_resources.o
+release/moc_ledindicator.o
+release/moc_remotekeyboardcontroller.o
+release/moc_remotemousecontroller.o
+release/moc_screencapturer.o
+release/moc_sendfile.o
+release/moc_server.o
